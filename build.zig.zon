@@ -1,0 +1,17 @@
+.{
+    .name = .zig_editor,
+    .version = "0.0.0",
+    .fingerprint = 0x80a12a3dc3dc8790,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .ghostty_vt = .{
+            .url = "https://release.files.ghostty.org/libghostty-vt/1.1.0/ghostty-vt-1.1.0.xcframework.zip",
+            .hash = "N-V-__8AAKAERgNIRpNSqlggbQIt0hy9D2M7Cu3wq4rwO0_3",
+        },
+        .vaxis = .{
+            .url = "git+https://github.com/rockorager/libvaxis#c228363a41f325ace21e48a446f651ec49fe6913",
+            .hash = "vaxis-0.6.0-BWNV_D4aEADI5WD_AdXRReX_nweO_jjwPmEV3s0voRdY",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src" },
+}
